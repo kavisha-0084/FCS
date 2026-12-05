@@ -1,7 +1,7 @@
 PRACTICAL 9
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 To create and manage a GitHub repository and synchronize local and remote repositories using basic Git commands.
