@@ -1,7 +1,7 @@
 PRACTICAL 5
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
