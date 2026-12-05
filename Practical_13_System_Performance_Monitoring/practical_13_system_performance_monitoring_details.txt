@@ -1,0 +1,20 @@
+PRACTICAL 13
+============
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+To analyze computer system performance by monitoring CPU utilization, memory usage, disk activity, and running processes using Linux system monitoring commands such as top, htop, vmstat, iostat, and free.
+
+Commands Covered:
+1. top: Displays running processes and real-time CPU/memory usage.
+2. htop: Interactive process and resource viewer (`sudo apt install htop`).
+3. vmstat: Reports CPU, memory, swap, I/O, and system activity (`vmstat 2`).
+4. iostat: Displays CPU and disk I/O statistics (`sudo apt install sysstat`, `iostat 2`).
+5. free -h: Displays human-readable RAM and swap usage.
+
+Result:
+The performance of the Linux computer system was successfully analyzed by monitoring CPU utilization, memory usage, disk activity, and running processes.
+
+Source File Included:
+- practical_13_system_monitoring.sh

@@ -1,0 +1,20 @@
+PRACTICAL 5
+===========
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+Write programs to create and manage processes using system calls such as fork(), exec(), and wait(). Study parent-child relationships and process lifecycle behaviour in Linux.
+
+Objective:
+To provide hands-on experience in POSIX process management within a Linux environment using core system calls—fork(), exec(), and wait()—covering process creation, memory space duplication, executable image replacement, parent-child synchronization, and lifecycle states.
+
+Compilation & Execution:
+- gcc -Wall fork_demo.c -o fork_demo && ./fork_demo
+- gcc -Wall exec_demo.c -o exec_demo && ./exec_demo
+- gcc -Wall wait_demo.c -o wait_demo && ./wait_demo
+
+Source Files Included:
+- fork_demo.c: Spawns a child process and prints PID/PPID.
+- exec_demo.c: Replaces child process image with `ls -l` using `execlp()`.
+- wait_demo.c: Synchronizes parent and child using `wait()` and retrieves child exit status (42).

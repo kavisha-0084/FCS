@@ -1,0 +1,22 @@
+PRACTICAL 6
+===========
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+Implement Linux memory management commands: Overview, free, vmstat, Memory Allocation System Calls (malloc, sbrk). Analyse how memory is allocated and utilized by running processes.
+
+Objective:
+To understand Linux virtual memory management architecture, system-wide memory telemetry commands (free, vmstat), user-space memory management (malloc), and low-level kernel system calls (brk, sbrk, mmap), as well as inspecting process address space maps using `/proc/[pid]/maps` and `pmap`.
+
+Commands & Compilation:
+- free -h | free -m | vmstat 1 3
+- gcc sbrk_demo.c -o sbrk_demo && ./sbrk_demo
+- gcc malloc_demo.c -o malloc_demo && ./malloc_demo
+- gcc memory_demo.c -o memory_demo && ./memory_demo
+- pmap -x <PID> | grep -E 'VmSize|VmRSS' /proc/<PID>/status
+
+Source Files Included:
+- sbrk_demo.c: Traces heap expansion and contraction using `sbrk()`.
+- malloc_demo.c: Demonstrates `malloc()` thresholds (Heap/brk vs. mmap).
+- memory_demo.c: Demonstrates Demand Paging (VIRT vs. RSS) using 100MB allocation and `memset()`.

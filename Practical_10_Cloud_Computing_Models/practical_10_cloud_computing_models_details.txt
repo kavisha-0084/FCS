@@ -1,0 +1,18 @@
+PRACTICAL 10
+============
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+To understand the basic concepts of cloud computing, including cloud service models (IaaS, PaaS, SaaS) and deployment models through hands-on activities.
+
+Models Studied:
+1. IaaS (Infrastructure as a Service): Provides virtual machines, storage, networks (e.g., Google Compute Engine, Amazon EC2). Demonstrated by creating Ubuntu VM `cloud-lab` on GCP and running Linux commands via SSH.
+2. PaaS (Platform as a Service): Provides a ready-to-use platform for developing and deploying applications (e.g., Google App Engine, Azure App Service).
+3. SaaS (Software as a Service): Provides complete software applications over the Internet (e.g., Google Docs, Gmail, Microsoft 365).
+
+Result:
+The IaaS, PaaS, and SaaS cloud service models were studied and demonstrated successfully.
+
+Source File Included:
+- practical_10_cloud_iaas.sh

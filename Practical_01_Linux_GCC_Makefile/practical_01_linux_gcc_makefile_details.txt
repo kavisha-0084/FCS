@@ -1,0 +1,25 @@
+PRACTICAL 1
+===========
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+a) Installation, Configuration & Customisations of Linux
+b) Introduction to GCC compiler: Basics of GCC, Compilation of program, Execution of program
+c) Time stamping, Automating the execution using Makefile
+
+Objective:
+- Install and configure a Linux distribution on a virtual machine (VirtualBox / UTM).
+- Understand the GNU Compiler Collection (GCC) toolchain and the four stages of compilation (Preprocessing, Compilation, Assembly, Linking).
+- Compile and execute C programs using GCC and automate multi-file builds using a Makefile.
+
+Learning Outcomes:
+1. Prepare and configure a Linux VM environment with appropriate RAM, CPU, and virtual disk settings.
+2. Verify and install GCC (`sudo apt update && sudo apt install build-essential`, `gcc --version`).
+3. Compile and run C programs (`gcc hello.c -o hello && ./hello`).
+4. Automate multi-file compilation and cleanup using `make` and `make clean`.
+
+Source Files Included:
+- hello.c: Basic Hello World C program.
+- calc.h, add.c, sub.c, mul.c, main.c: Multi-file C calculator project.
+- Makefile: Automates compilation into `test.exe` and cleanup via `make clean`.

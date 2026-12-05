@@ -1,0 +1,28 @@
+PRACTICAL 11
+============
+Course: Fundamentals of Computer Science (26CSE0107)
+Student: Bhavika | Roll No: 2610990820 | Group: G9
+
+Title:
+To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
+
+VM Configuration (Google Cloud Compute Engine):
+- VM Name: cloud-lab-vm
+- Operating System: Ubuntu Linux
+- Machine Type: Small/basic configuration
+- Boot Disk: Ubuntu | Network: Default
+
+Operations Performed:
+1. pwd - Display current working directory
+2. ls - List files
+3. mkdir cloudlab - Create directory
+4. cd cloudlab - Change directory
+5. echo "Cloud Computing Lab" > test.txt - Create file
+6. cat test.txt - Display file contents
+7. whoami - Display current user
+8. free -h - Check memory usage
+9. df -h - Check disk space
+10. uname -a - Check Linux version and kernel info
+
+Source File Included:
+- practical_11_cloud_vm_ops.sh
