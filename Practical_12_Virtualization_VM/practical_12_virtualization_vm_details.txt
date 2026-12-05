@@ -1,7 +1,7 @@
 PRACTICAL 12
 ============
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 To understand the concept of virtualization by creating and using a virtual machine in a virtualization environment.
