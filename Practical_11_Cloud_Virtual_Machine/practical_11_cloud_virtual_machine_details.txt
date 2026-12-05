@@ -1,7 +1,7 @@
 PRACTICAL 11
 ============
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 To create and configure a cloud-based virtual machine and perform basic Linux operations on the virtual machine.
