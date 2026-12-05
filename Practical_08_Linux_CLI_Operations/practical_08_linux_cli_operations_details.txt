@@ -1,7 +1,7 @@
 PRACTICAL 8
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 To learn and execute basic Linux command-line operations for file management, directory navigation, file viewing, and obtaining command help through the terminal.
