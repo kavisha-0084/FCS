@@ -1,7 +1,7 @@
 PRACTICAL 4
 ===========
 Course: Fundamentals of Computer Science (26CSE0107)
-Student: Bhavika | Roll No: 2610990820 | Group: G9
+Student: Kavisha | Roll No: 2610990084 | Group: G9
 
 Title:
 Execute the basic and user status commands like: su, sudo, man, help, history, who, whoami, id, uname, uptime, free, tty, cal, date, hostname, reboot, clear and their options.
