@@ -1,0 +1,12 @@
+Practical 8: Linux command-line file and directory operations
+
+Aim:
+To perform Linux command-line operations for directory navigation, file management, file viewing and command help.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_8.txt.
+The original practical record PDF in the repository root contains the page screenshots.

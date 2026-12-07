@@ -1,0 +1,12 @@
+Practical 12: Virtualization using Oracle VirtualBox
+
+Aim:
+To understand virtualization by creating and using a virtual machine in a virtualization environment.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_12.txt.
+The original practical record PDF in the repository root contains the page screenshots.

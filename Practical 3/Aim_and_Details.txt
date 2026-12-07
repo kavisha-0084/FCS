@@ -1,0 +1,12 @@
+Practical 3: Directory commands: cd, pwd, mkdir and rmdir
+
+Aim:
+To navigate and manage the Linux directory hierarchy using cd, pwd, mkdir and rmdir and their options.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_3.txt.
+The original practical record PDF in the repository root contains the page screenshots.

@@ -1,0 +1,258 @@
+FUNDAMENTALS OF COMPUTER SCIENCE (26CSE0107)
+Practical 13: Linux system performance monitoring
+Student: Kavisha Pandey | Roll No.: 2610990084 | Section: G9
+
+AIM
+To analyze system performance by monitoring CPU, memory, disk activity and running processes with Linux monitoring commands.
+
+RELEVANT DETAILS FROM THE PROVIDED PRACTICAL RECORD
+(The content below is transcribed from the supplied PDF text. Refer to the root PDF for the original page layout and screenshots.)
+
+Program 13:
+
+To analyze computer system performance by monitoring CPU utilization, memory
+usage, disk activity, and running processes using Linux system monitoring
+commands such as top, htop, vmstat, iostat, and free.
+
+Requirements
+   ● Computer/Laptop or Ubuntu Virtual Machine
+   ● Ubuntu/Linux operating system
+   ● Terminal
+
+Theory
+Linux provides several commands to monitor the performance of a computer system.
+
+
+Comman                          Purpose
+   d
+
+
+Top         Displays running processes and CPU/memory
+            usage
+
+
+htop        Interactive view of running processes and system
+            resources
+
+
+vmstat      Displays CPU, memory, processes, and system
+            activity
+
+
+iostat      Displays CPU and disk I/O statistics
+
+
+free        Displays memory and swap usage
+
+Kavisha Pandey 2610990084 G9                                               Page | 71
+                                       Fundamentals of Computer Science (26CSE0107)
+
+
+
+
+                                  Procedure
+Step 1: Open Terminal
+Open the Terminal in Ubuntu.
+
+
+
+Step 2: Monitor CPU and Running Processes Using top
+Execute:
+
+ top
+
+ The command displays:
+
+   ● CPU utilization
+   ● Memory utilization
+   ● Running processes
+   ● Process ID (PID)
+   ● CPU usage of each process
+   ● Memory usage of each process
+
+Observe the CPU and memory values.
+
+To exit top, press:
+
+ q
+
+
+Step 3: Monitor Using htop
+Execute:
+
+ htop
+
+ If htop is not installed, use:
+
+Kavisha Pandey 2610990084 G9                                         Page | 72
+                                                Fundamentals of Computer Science (26CSE0107)
+
+  sudo apt update && sudo apt install htop
+
+  Then execute:
+
+  htop
+
+  htop provides an interactive display of:
+
+      ● CPU usage
+      ● Memory usage
+      ● Running processes
+      ● Process IDs
+      ● CPU usage by individual processes
+
+To exit, press:
+
+  F10 or
+
+  q
+
+
+Step 4: Monitor System Performance Using vmstat
+Execute:
+
+  vmstat
+
+  For continuous monitoring every 2 seconds:
+
+  vmstat 2
+
+  Observe:
+
+      ● Process information
+      ● Memory usage
+      ● Swap activity
+      ● CPU usage
+      ● System activity
+
+Press Ctrl + C to stop continuous monitoring.
+
+
+Kavisha Pandey 2610990084 G9                                                  Page | 73
+                                              Fundamentals of Computer Science (26CSE0107)
+
+Step 5: Monitor Disk Activity Using iostat
+Execute:
+
+ iostat
+
+ If the command is not available, install the required package:
+
+ sudo apt install sysstat
+
+ Then execute:
+
+ iostat
+
+ For continuous monitoring:
+
+ iostat 2
+
+ Observe:
+
+   ● CPU utilization
+   ● Disk input/output activity
+   ● Read operations
+   ● Write operations
+
+Press Ctrl + C to stop.
+
+
+
+Step 6: Monitor Memory Using free
+Execute:
+
+ free -h
+
+ The -h option displays the values in an easy-to-read format.
+
+Observe:
+
+   ● Total memory
+   ● Used memory
+   ● Free memory
+
+Kavisha Pandey 2610990084 G9                                                Page | 74
+                                        Fundamentals of Computer Science (26CSE0107)
+
+    ● Available memory
+    ● Swap memory
+
+
+
+
+                               Observation Table
+ S.     Comman Parameter Monitored      Observati
+ No.       d                               on
+
+
+1       top         CPU & Processes     Live view
+                                        of system’s
+                                        overall
+                                        resource
+                                        usage and
+                                        running
+                                        processes
+
+
+2       htop        CPU, Memory &       Interactive
+                    Processes           real-time
+                                        system
+                                        monitor
+                                        and
+                                        process
+                                        viewer
+
+
+3       vmstat      CPU & Memory        High-level
+                                        snapshot of
+                                        system’s
+                                        overall
+                                        performan
+                                        ce reported
+
+
+
+
+Kavisha Pandey 2610990084 G9                                          Page | 75
+                                           Fundamentals of Computer Science (26CSE0107)
+
+
+
+4       iostat      Disk Activity         Monitoring
+                                          system
+                                          storage
+                                          device
+                                          loading
+                                          and CPU
+                                          utilization
+
+
+5       free -h Memory & Swap             Table with
+                                          amount of
+                                          free and
+                                          used
+                                          physical
+                                          RAM and
+                                          swap
+                                          memory in
+                                          human
+                                          readable
+                                          form
+
+
+
+The performance of the Linux computer system was successfully analyzed by
+monitoring CPU utilization, memory usage, disk activity, and running processes
+using the top, htop, vmstat, iostat, and free commands.
+
+
+
+
+Kavisha Pandey 2610990084 G9                                             Page | 76
+                               Fundamentals of Computer Science (26CSE0107)
+
+
+
+
+Kavisha Pandey 2610990084 G9                                 Page | 77

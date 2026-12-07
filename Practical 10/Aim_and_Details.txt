@@ -1,0 +1,12 @@
+Practical 10: Cloud computing service models: IaaS, PaaS and SaaS
+
+Aim:
+To understand IaaS, PaaS and SaaS cloud service models and perform the cloud-based activity described in the practical.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_10.txt.
+The original practical record PDF in the repository root contains the page screenshots.

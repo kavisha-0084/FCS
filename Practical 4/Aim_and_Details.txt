@@ -1,0 +1,12 @@
+Practical 4: Linux user and system status commands
+
+Aim:
+To practise Linux user/session administration, privilege handling, system status inspection, documentation, history and terminal-control commands.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_4.txt.
+The original practical record PDF in the repository root contains the page screenshots.

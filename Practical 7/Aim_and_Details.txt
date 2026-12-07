@@ -1,0 +1,12 @@
+Practical 7: Basic Git version-control operations
+
+Aim:
+To understand version control and perform fundamental Git operations including repository creation, staging, committing and viewing history.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_7.txt.
+The original practical record PDF in the repository root contains the page screenshots.

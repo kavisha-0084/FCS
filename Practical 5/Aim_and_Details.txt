@@ -1,0 +1,12 @@
+Practical 5: Process management using fork, exec and wait
+
+Aim:
+To create and manage processes using fork(), exec() and wait(), and study parent–child relationships and process lifecycle behaviour.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_5.txt.
+The original practical record PDF in the repository root contains the page screenshots.

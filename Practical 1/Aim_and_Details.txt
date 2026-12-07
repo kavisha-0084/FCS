@@ -1,0 +1,12 @@
+Practical 1: Linux installation, GCC compiler, timestamps and Makefile
+
+Aim:
+To install and configure a Linux distribution in VirtualBox, understand GCC compilation and execution, and explore timestamps and Makefile-based automation.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_1.txt.
+The original practical record PDF in the repository root contains the page screenshots.

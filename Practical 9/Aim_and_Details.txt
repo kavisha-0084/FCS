@@ -1,0 +1,12 @@
+Practical 9: GitHub repository creation and synchronization
+
+Aim:
+To create and manage a GitHub repository and synchronize local and remote repositories using Git.
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_9.txt.
+The original practical record PDF in the repository root contains the page screenshots.

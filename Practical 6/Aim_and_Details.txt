@@ -1,0 +1,12 @@
+Practical 6: Linux memory management and allocation system calls
+
+Aim:
+To inspect Linux memory usage and understand memory allocation through free, vmstat, malloc(), brk(), sbrk() and mmap().
+
+Student: Kavisha Pandey
+Roll No.: 2610990084
+Section: G9
+Course: Fundamentals of Computer Science (26CSE0107)
+
+Detailed procedure, theory, commands and examples are in Practical_6.txt.
+The original practical record PDF in the repository root contains the page screenshots.
